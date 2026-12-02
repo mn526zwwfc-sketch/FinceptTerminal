@@ -59,5 +59,5 @@ Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; 
 
 ## Tus papers (2)
 
-- **Ley de la raíz cuadrada del impacto de mercado (arXiv 2606.07059) (2026)**: El impacto de una orden es ∝ σ·√(Q/V) (volatilidad diaria, tamaño, volumen diario).
+- **Diffusive in plain sight: An inconspicuous law of market impact (arXiv 2606.07059) (2026)**: Sin información privada, el impacto de una orden es ∝ σ·√(Q/V) (volatilidad diaria, tamaño, volumen diario); con fuerte acoplamiento informativo tiende a lineal.
 - **Optimal execution of portfolio transactions (2001)**: Calendario óptimo de liquidación: equilibra impacto y riesgo de precio (TWAP si no hay aversión).

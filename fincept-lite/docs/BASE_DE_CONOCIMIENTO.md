@@ -67,7 +67,7 @@ En total, **83 entradas** sin duplicados. En la terminal: pantalla FUND (panel *
 
 | Año | Paper | Idea clave | Código | Fuente |
 |---|---|---|---|---|
-| 2026 | Bonart: Ley de la raíz cuadrada del impacto de mercado (arXiv 2606.07059) | El impacto de una orden es ∝ σ·√(Q/V) (volatilidad diaria, tamaño, volumen diario). / Explica por qué el impacto ∝ σ√(Q/V) y da una prueba de consistencia para modelos de impacto | `agents.plan_orders`, `tools._qf_impact`, `tools.qf_execution_plan`, `tools.qf_function` | fondo, quant-finance-research · [video](https://www.tiktok.com/@vince.quant/video/7650178525793635616) |
+| 2026 | Bonart: [Diffusive in plain sight: An inconspicuous law of market impact (arXiv 2606.07059)](https://doi.org/10.48550/arXiv.2606.07059) | Sin información privada, el impacto de una orden es ∝ σ·√(Q/V) (volatilidad diaria, tamaño, volumen diario); con fuerte acoplamiento informativo tiende a lineal. / Explica por qué el impacto ∝ σ√(Q/V) y da una prueba de consistencia para modelos de impacto | `agents.plan_orders`, `tools._qf_impact`, `tools.qf_execution_plan`, `tools.qf_function` | fondo, quant-finance-research · [video](https://www.tiktok.com/@vince.quant/video/7650178525793635616) |
 | 2001 | Almgren, Chriss: [Optimal execution of portfolio transactions](https://doi.org/10.21314/jor.2001.041) | Calendario óptimo de liquidación: equilibra impacto y riesgo de precio (TWAP si no hay aversión). / Calendario óptimo de liquidación: TWAP si no hay aversión al riesgo, más cargado al inicio si la hay | `tools._qf_impact`, `tools.qf_execution_plan`, `tools.qf_function` | fondo, quant-finance-research · [video](https://www.tiktok.com/@vince.quant/video/7652137153161415969) |
 
 ### Fondo · Analista de sentimiento
