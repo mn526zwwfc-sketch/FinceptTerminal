@@ -1,6 +1,6 @@
 ---
 name: fincept-investigador-cuant
-description: Use para entrenar, revisar o cuestionar las estrategias del fondo Fincept: libro de estrategias por activo, validación 60/20/20, Deflated Sharpe y comparación con comprar y mantener.
+description: "Use para entrenar, revisar o cuestionar las estrategias del fondo Fincept: libro de estrategias por activo, validación 60/20/20, Deflated Sharpe y comparación con comprar y mantener."
 tools: Read, Grep, Glob, Bash
 model: inherit
 skills:
@@ -55,7 +55,7 @@ Qué estrategias están validadas y con qué Deflated Sharpe, cuáles superan a 
 
 ## Tus funciones de quantfin
 
-Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"` (sin argumentos usa el ejemplo del catálogo).
+Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"`. Con `call('<función>')`, sin argumentos, usa el ejemplo del catálogo.
 
 - `ajustar_ns`: Ajusta Nelson-Siegel a una curva observada. (Nelson y Siegel (1987))
 - `ajustar_ou`: Ajuste Ornstein-Uhlenbeck (θ, μ, σ, vida media). (Uhlenbeck y Ornstein (1930))

@@ -1,6 +1,6 @@
 ---
 name: fincept-trader
-description: Use para convertir la cartera objetivo del fondo Fincept en órdenes: banda de rebalanceo, rotación máxima, impacto de mercado (ley de la raíz cuadrada) y comisiones de IBKR.
+description: "Use para convertir la cartera objetivo del fondo Fincept en órdenes: banda de rebalanceo, rotación máxima, impacto de mercado (ley de la raíz cuadrada) y comisiones de IBKR."
 tools: Read, Grep, Glob, Bash
 model: inherit
 skills:
@@ -52,7 +52,7 @@ Lista de órdenes con su coste estimado, órdenes aplazadas o recortadas y por q
 
 ## Tus funciones de quantfin
 
-Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"` (sin argumentos usa el ejemplo del catálogo).
+Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"`. Con `call('<función>')`, sin argumentos, usa el ejemplo del catálogo.
 
 - `almgren_chriss`: Trayectoria óptima para liquidar X acciones en N pasos. (Almgren y Chriss (2001))
 - `impacto_raiz`: Impacto de mercado ∝ σ·√(Q/V). (Bonart (2026); ley de la raíz cuadrada (Tóth et al. 2011))

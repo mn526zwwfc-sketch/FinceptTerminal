@@ -37,6 +37,7 @@ def test_every_function_runs_its_example(name):
     d = qc.describe(name)
     out = qc.call(name, d["example"])
     assert set(out["result"]) == set(d["outputs"]) and out["papers"]
+    assert set(qc.call(name)["result"]) == set(d["outputs"]), "sin argumentos usa el ejemplo del catálogo"
     for u in d["used_in"]:
         assert _resolves(u), f"{name}: {u}"
 

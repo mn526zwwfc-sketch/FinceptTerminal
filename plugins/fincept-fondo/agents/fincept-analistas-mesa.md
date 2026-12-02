@@ -1,6 +1,6 @@
 ---
 name: fincept-analistas-mesa
-description: Use para analizar los 17 activos del fondo Fincept por mesa: tendencia, momentum, RSI, volatilidad, drawdown, estado de pánico, burbujas (SADF) y el debate alcista/bajista de cada uno.
+description: "Use para analizar los 17 activos del fondo Fincept por mesa: tendencia, momentum, RSI, volatilidad, drawdown, estado de pánico, burbujas (SADF) y el debate alcista/bajista de cada uno."
 tools: Read, Grep, Glob, Bash
 model: inherit
 skills:
@@ -57,7 +57,7 @@ Tabla por mesa con veredicto (alcista, bajista, dividido), el argumento más fue
 
 ## Tus funciones de quantfin
 
-Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"` (sin argumentos usa el ejemplo del catálogo).
+Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"`. Con `call('<función>')`, sin argumentos, usa el ejemplo del catálogo.
 
 - `basis_momentum`: Momentum del 1.er vencimiento menos el del 2.º. (Boons y Porras Prado (2019))
 - `black_scholes`: Precio y griegas de una opción europea. (Black y Scholes (1973); Merton (1973))

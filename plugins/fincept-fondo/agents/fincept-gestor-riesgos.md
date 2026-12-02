@@ -1,6 +1,6 @@
 ---
 name: fincept-gestor-riesgos
-description: Use para revisar el riesgo del fondo Fincept con poder de veto: límites por activo y mesa, volatilidad objetivo, burbujas, covarianza, caja mínima y cortacircuitos.
+description: "Use para revisar el riesgo del fondo Fincept con poder de veto: límites por activo y mesa, volatilidad objetivo, burbujas, covarianza, caja mínima y cortacircuitos."
 tools: Read, Grep, Glob, Bash
 model: inherit
 skills:
@@ -59,7 +59,7 @@ Veredicto (aprobado, aprobado con recortes o vetado), los controles que saltaron
 
 ## Tus funciones de quantfin
 
-Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"` (sin argumentos usa el ejemplo del catálogo).
+Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"`. Con `call('<función>')`, sin argumentos, usa el ejemplo del catálogo.
 
 - `absorption_ratio`: Varianza absorbida por los primeros componentes principales. (Kritzman, Li, Page y Rigobon (2011))
 - `adf_t`: Estadístico t de Dickey-Fuller aumentado. (Dickey y Fuller (1979))

@@ -274,10 +274,15 @@ def _py(v):
     return v
 
 
-def call(name: str, args: dict) -> dict:
-    """Valida los argumentos y ejecuta la función de quantfin. Devuelve sus salidas con nombre."""
+def call(name: str, args: dict | None = None) -> dict:
+    """Valida los argumentos y ejecuta la función de quantfin. Devuelve sus salidas con nombre.
+
+    Sin ``args`` usa el ejemplo del catálogo (``describe(name)["example"]``).
+    """
     if name not in FUNCS:
         raise QfArgError(f"Unknown function {name!r}. Call qf_catalog to list the {len(FUNCS)} functions.")
+    if args is None:
+        args = describe(name)["example"]
     spec = FUNCS[name]
     known = {p.name for p in spec.params}
     extra = set(args) - known

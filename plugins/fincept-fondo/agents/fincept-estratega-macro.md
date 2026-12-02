@@ -1,6 +1,6 @@
 ---
 name: fincept-estratega-macro
-description: Use para leer el ciclo económico y el régimen de mercado (expansivo, neutral o defensivo) del fondo Fincept: tipos, paro (regla de Sahm), inflación y fragilidad sistémica (absorption ratio).
+description: "Use para leer el ciclo económico y el régimen de mercado (expansivo, neutral o defensivo) del fondo Fincept: tipos, paro (regla de Sahm), inflación y fragilidad sistémica (absorption ratio)."
 tools: Read, Grep, Glob, Bash
 model: inherit
 skills:
@@ -56,7 +56,7 @@ Régimen, las 3 razones principales con sus cifras, el riesgo macro que vigilar�
 
 ## Tus funciones de quantfin
 
-Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"` (sin argumentos usa el ejemplo del catálogo).
+Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"`. Con `call('<función>')`, sin argumentos, usa el ejemplo del catálogo.
 
 - `absorption_ratio`: Varianza absorbida por los primeros componentes principales. (Kritzman, Li, Page y Rigobon (2011))
 - `adf_t`: Estadístico t de Dickey-Fuller aumentado. (Dickey y Fuller (1979))

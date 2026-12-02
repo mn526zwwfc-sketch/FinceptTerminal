@@ -1,6 +1,6 @@
 ---
 name: fincept-cio
-description: Use para construir o explicar la cartera objetivo del fondo Fincept a partir de las opiniones del equipo de investigación (convicción × confianza × régimen × paridad de riesgo).
+description: "Use para construir o explicar la cartera objetivo del fondo Fincept a partir de las opiniones del equipo de investigación (convicción × confianza × régimen × paridad de riesgo)."
 tools: Read, Grep, Glob, Bash
 model: inherit
 ---
@@ -48,7 +48,7 @@ Acta del comité (máx. 200 palabras): cartera objetivo, inversión total y caja
 
 ## Tus funciones de quantfin
 
-Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"` (sin argumentos usa el ejemplo del catálogo).
+Se ejecutan con `.venv/bin/python -c "from server.quantfin_catalog import call; print(call('<función>', {...}))"`. Con `call('<función>')`, sin argumentos, usa el ejemplo del catálogo.
 
 - `risk_parity`: Pesos de paridad de riesgo (contribuciones iguales). (Maillard, Roncalli y Teïletche (2010))
 

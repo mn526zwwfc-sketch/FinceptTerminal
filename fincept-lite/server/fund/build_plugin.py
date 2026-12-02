@@ -152,7 +152,7 @@ def _copy_skill(name: str, src: Path, dst: Path) -> None:
 def agent_markdown(ag: dict, profile: dict) -> str:
     r = ROLES[ag["id"]]
     skills = ag["skills"]
-    fm = ["---", f"name: {r['file']}", f"description: {r['when']}", "tools: Read, Grep, Glob, Bash",
+    fm = ["---", f"name: {r['file']}", "description: " + json.dumps(r["when"], ensure_ascii=False), "tools: Read, Grep, Glob, Bash",
           "model: inherit"]
     if skills:
         fm += ["skills:"] + [f"  - {s}" for s in skills]
@@ -176,7 +176,8 @@ def agent_markdown(ag: dict, profile: dict) -> str:
     if profile["functions"]:
         body += ["", "## Tus funciones de quantfin", "",
                  "Se ejecutan con `.venv/bin/python -c \"from server.quantfin_catalog import call; "
-                 "print(call('<función>', {...}))\"` (sin argumentos usa el ejemplo del catálogo).", ""]
+                 "print(call('<función>', {...}))\"`. Con `call('<función>')`, sin argumentos, "
+                 "usa el ejemplo del catálogo.", ""]
         body += [f"- `{f}`: {FUNCS[f].summary} ({FUNCS[f].papers})" for f in profile["functions"]]
     body += ["", f"## Tus papers ({len(profile['papers'])})", ""]
     for p in sorted(profile["papers"], key=lambda p: -(p["year"] or 0)):

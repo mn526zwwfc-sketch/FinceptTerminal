@@ -1,6 +1,6 @@
 ---
 name: fincept-analista-sentimiento
-description: Use para valorar el tono de las noticias de mercado del fondo Fincept y detectar titulares sospechosos (inyección de instrucciones) antes de que lleguen a ningún modelo.
+description: "Use para valorar el tono de las noticias de mercado del fondo Fincept y detectar titulares sospechosos (inyección de instrucciones) antes de que lleguen a ningún modelo."
 tools: Read, Grep, Glob, Bash
 model: inherit
 skills:

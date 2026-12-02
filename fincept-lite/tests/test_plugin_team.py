@@ -48,3 +48,11 @@ def test_team_sections_from_a_real_cycle(client, user, tmp_path):
     p = tmp_path / "acta.json"
     p.write_text(json.dumps(rep, default=str))
     assert team.main(["trader", "--from", str(p)]) == 0
+
+
+def test_agent_descriptions_are_quoted_yaml_strings():
+    """Una descripción con ': ' sin comillas no es YAML válido para lectores estrictos."""
+    for ag in T.AGENTS:
+        text = (B.PLUGIN / "agents" / f"{B.ROLES[ag['id']]['file']}.md").read_text(encoding="utf-8")
+        line = next(ln for ln in text.splitlines() if ln.startswith("description: "))
+        assert json.loads(line.removeprefix("description: ")) == B.ROLES[ag["id"]]["when"]
